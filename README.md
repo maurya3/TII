@@ -18,6 +18,7 @@ The checked-in model and figures are from a real Gazebo experiment performed
 on 11 December 2026, not placeholder values. The run collected 1,072 vehicle
 transitions, used 80% for fitting and 20% for unseen validation, and then
 tracked the supplied CSV path from a fresh simulator reset.
+![Demo Video](demo_video.mp4)
 
 | Measurement | Result |
 |---|---:|
