@@ -5,3 +5,4 @@
 *.bag
 __pycache__/
 *.pyc
+**/ASSIGNMENT_SOLUTION_3_STEPS.md
