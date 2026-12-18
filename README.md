@@ -30,6 +30,10 @@ tracked the supplied CSV path from a fresh simulator reset.
 | Samples satisfying the 1 m limit | 100% |
 | Maximum measured tracking speed | 2.1728 m/s (7.82 km/h) |
 
+![System Identification Plot](src/results/system_identification_validation.png)
+
+![Cross Track Error Data](src/results/cross_track_error.png)
+
 The complete method, equations, coefficients, evidence, and interpretation are
 in [results/EXPERIMENT_REPORT.md](results/EXPERIMENT_REPORT.md). The required
 figures are [results/system_identification_validation.png](results/system_identification_validation.png)
