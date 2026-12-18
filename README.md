@@ -18,6 +18,7 @@ The checked-in model and figures are from a real Gazebo experiment performed
 on 11 December 2026, not placeholder values. The run collected 1,072 vehicle
 transitions, used 80% for fitting and 20% for unseen validation, and then
 tracked the supplied CSV path from a fresh simulator reset.
+![Demo Video](demo_video.mp4)
 
 | Measurement | Result |
 |---|---:|
@@ -28,6 +29,10 @@ tracked the supplied CSV path from a fresh simulator reset.
 | Maximum cross-track error | 0.437227 m |
 | Samples satisfying the 1 m limit | 100% |
 | Maximum measured tracking speed | 2.1728 m/s (7.82 km/h) |
+
+![System Identification Plot](src/results/system_identification_validation.png)
+
+![Cross Track Error Data](src/results/cross_track_error.png)
 
 The complete method, equations, coefficients, evidence, and interpretation are
 in [results/EXPERIMENT_REPORT.md](results/EXPERIMENT_REPORT.md). The required
