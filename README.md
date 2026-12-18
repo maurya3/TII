@@ -11,6 +11,7 @@ tracking. It targets the supported Ubuntu 24.04 combination:
 The package records simulator data, learns a dynamic model, validates it with
 held-out RMSE, tracks an `x,y[,yaw]` CSV path with MPC, enforces 20 km/h, sends
 paths to RViz2, and generates the assignment figures.
+![DEMO](src/results/demo.gif) 
 
 ## Measured assignment result
 
