@@ -1,4 +1,4 @@
-# ROS 2 Jazzy + Gazebo Sim learned-model MPC for the Polaris GEM e2
+# System Identification  + Gazebo Sim learned-model MPC for the Polaris GEM e2
 
 This is a complete ROS 2 C++ solution for system identification and CSV-path
 tracking. It targets the supported Ubuntu 24.04 combination:
