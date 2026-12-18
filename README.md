@@ -10,9 +10,7 @@ tracking. It targets the supported Ubuntu 24.04 combination:
 
 The package records simulator data, learns a dynamic model, validates it with
 held-out RMSE, tracks an `x,y[,yaw]` CSV path with MPC, enforces 20 km/h, sends
-paths to RViz2, and generates the assignment figures. The complete work is
-separated into three simple parts in
-[docs/ASSIGNMENT_SOLUTION_3_STEPS.md](docs/ASSIGNMENT_SOLUTION_3_STEPS.md).
+paths to RViz2, and generates the assignment figures.
 
 ## Measured assignment result
 
